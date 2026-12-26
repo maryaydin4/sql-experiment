@@ -1,0 +1,2 @@
+# sql-experiment
+Daily practice
